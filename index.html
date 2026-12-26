@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexora — Создаём сайты для бизнеса</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #080d1a;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 8%;
+      border-bottom: 1px solid #1c2942;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: bold;
+      color: #58a6ff;
+    }
+
+    nav a {
+      color: #c5d2e8;
+      text-decoration: none;
+      margin-left: 25px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 110px 20px;
+      background: radial-gradient(ellipse at top, #142d57, #080d1a 70%);
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      max-width: 800px;
+      margin: 0 auto 20px;
+    }
+
+    .hero p {
+      color: #aab9d1;
+      font-size: 19px;
+      max-width: 600px;
+      margin: 0 auto 35px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #2878f0;
+      color: white;
+      padding: 14px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .services {
+      padding: 75px 8%;
+      text-align: center;
+    }
+
+    .services h2 {
+      font-size: 34px;
+      margin-bottom: 35px;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      background: #111c31;
+      border: 1px solid #263957;
+      border-radius: 12px;
+      padding: 30px;
+      width: 280px;
+      text-align: left;
+    }
+
+    .card h3 {
+      color: #58a6ff;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #aab9d1;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #8293ad;
+      border-top: 1px solid #1c2942;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 34px;
+      }
+
+      nav a {
+        margin-left: 10px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">NEXORA</div>
+    <nav>
+      <a href="#services">Услуги</a>
+      <a href="#prices">Цены</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Создаём сайты, которые помогают бизнесу расти</h1>
+    <p>
+      Современные сайты для компаний, предпринимателей
+      и новых проектов. Быстро, понятно и профессионально.
+    </p>
+    <a class="button" href="mailto:nexoramessage@proton.me">Обсудить проект</a>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Наши услуги</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Сайты-визитки</h3>
+        <p>Представьте свой бизнес в интернете с помощью современного сайта.</p>
+      </div>
+
+      <div class="card">
+        <h3>Лендинги</h3>
+        <p>Страницы для презентации услуг, продуктов и предложений.</p>
+      </div>
+
+      <div class="card">
+        <h3>Редизайн</h3>
+        <p>Обновление внешнего вида сайта и улучшение удобства использования.</p>
+      </div>
+    </div>
+  </section>
+
+  
+<section id="prices" style="padding: 70px 8%; text-align: center;">
+  <h2 style="font-size: 34px; margin-bottom: 35px;">Наши тарифы</h2>
+
+  <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;">
+
+    <div class="card">
+      <h3>Стартовый</h3>
+      <h2>2 990 ₽</h2>
+      <p>Простой сайт-визитка для вашего проекта.</p>
+    </div>
+
+    <div class="card">
+      <h3>Бизнес</h3>
+      <h2>5 990 ₽</h2>
+      <p>Современный сайт с презентацией ваших услуг.</p>
+    </div>
+
+    <div class="card">
+      <h3>Премиум</h3>
+      <h2>9 990 ₽</h2>
+      <p>Расширенный сайт с индивидуальным дизайном.</p>
+    </div>
+
+  </div>
+</section>
+
+  <footer id="contacts">
+    <p>© 2026 Nexora. Все права защищены.</p>
+    <p>Свяжитесь с нами: <a href="mailto:nexoramessage@proton.me">nexoramessage@proton.me</a></p>
+  </footer>
+
+</body>
+</html>
